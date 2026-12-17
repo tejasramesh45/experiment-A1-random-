@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>change random colors</h2>
+    <button onclick="changeColor()">Change Color</button>
+    <script>
+        function changeColor() {
+            var bg  = ["red", "blue", "green", "yellow", "purple"];
+            var randomColor = bg[Math.floor(Math.random() * bg.length)];
+            document.body.style.backgroundColor = randomColor;
+        }
+    </script>
+</body>
+</html>
